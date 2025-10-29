@@ -4,7 +4,7 @@
     "description": "Обёртка PHP для работы с Open Api",
     "autoload": {
         "psr-4": {
-            "MecthaMarket\\OpenApi\\": "src/"
+            "MechtaMarket\\OpenApi\\": "src/"
         }
     },
     "authors": [
