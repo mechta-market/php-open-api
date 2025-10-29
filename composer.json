@@ -1,5 +1,5 @@
 {
-    "name": "mectha-market/open-api",
+    "name": "mechta-market/open-api",
     "type": "package",
     "description": "Обёртка PHP для работы с Open Api",
     "autoload": {
